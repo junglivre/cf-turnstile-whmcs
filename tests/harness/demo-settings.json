@@ -1,0 +1,13 @@
+{
+    "site_key": "1x00000000000000000000AA",
+    "secret_key": "1x0000000000000000000000000000000AA",
+    "enable_login": "on",
+    "enable_register": "on",
+    "enable_pwreset": "on",
+    "enable_contact": "on",
+    "enable_ticket": "on",
+    "enable_cart": "on",
+    "theme": "auto",
+    "size": "flexible",
+    "log_failures": "on"
+}
